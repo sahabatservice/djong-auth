@@ -1,0 +1,54 @@
+{
+  "name": "@djong/auth",
+  "version": "0.1.0",
+  "description": "Zero-dependency authentication and cryptography toolkit for Node.js (scrypt, JWT HS256-512 & Ed25519, RFC 6238 TOTP 2FA, OAuth2 PKCE, CSRF, brute-force lockout).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "types/",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sahabatservice/djong-auth.git"
+  },
+  "homepage": "https://github.com/sahabatservice/djong-auth#readme",
+  "bugs": {
+    "url": "https://github.com/sahabatservice/djong-auth/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "auth",
+    "jwt",
+    "ed25519",
+    "totp",
+    "2fa",
+    "scrypt",
+    "pkce",
+    "csrf",
+    "security",
+    "zero-dependency",
+    "typescript",
+    "djong"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
