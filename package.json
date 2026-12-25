@@ -1,6 +1,6 @@
 {
   "name": "@djong/auth",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency authentication and cryptography toolkit for Node.js (scrypt, JWT HS256-512 & Ed25519, RFC 6238 TOTP 2FA, OAuth2 PKCE, CSRF, brute-force lockout).",
   "type": "module",
   "main": "./src/index.js",
@@ -26,7 +26,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/sahabatservice/djong-auth.git"
+    "url": "git+https://github.com/sahabatservice/djong-auth.git"
   },
   "homepage": "https://github.com/sahabatservice/djong-auth#readme",
   "bugs": {
